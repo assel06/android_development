@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Egov Application</string>
+    <string name="askarova_assel_kairatkyzy">ASKAROVA ASSEL KAIRATKYZY</string>
+    <string name="full_patronymic_with_code">000000666666</string>
+    <string name="home" />
+
+
+        <string name="home_bottom_nav">Главная</string>
+        <string name="more">Сведения</string>
+        <string name="select">Услуги</string>
+        <string name="notification">Уведомления</string>
+        <string name="user">Профиль</string>
+    <string name="homeee">home</string>
+    <string name="profile_photo">profile_photo\n</string>
+    <string name="surname_name">АСҚАРОВА ӘСЕЛ</string>
+    <string name="father_name">ҚАЙРАТҚЫЗЫ</string>
+    <string name="arrow">arrow\n</string>
+    <string name="main_page">Главная</string>
+    <string name="my_eds">my_eds</string>
+    <string name="my_digitak_signature">Мои ЭЦП</string>
+    <string name="my_digital_signature">my_digital_signature</string>
+    <string name="My_digital_signatures">My_digital_signatures</string>
+    <string name="_123456789012">123456789012</string>
+</resources>
+

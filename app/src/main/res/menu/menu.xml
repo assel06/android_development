@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/home_bottom_nav"
+        android:title="@string/home_bottom_nav" />
+    <item
+        android:id="@+id/nav_favorites"
+        android:icon="@drawable/more_bottom_nav"
+        android:title="@string/more" />
+    <item
+        android:id="@+id/nav_responses"
+        android:icon="@drawable/select"
+        android:title="@string/select" />
+    <item
+        android:id="@+id/nav_messages"
+        android:icon="@drawable/notification"
+        android:title="@string/notification" />
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/profile_bottom_nav"
+        android:title="@string/user" />
+
+</menu>
